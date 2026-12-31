@@ -1,0 +1,26 @@
+{
+  "model": "step-5",
+  "messages": [
+    { "role": "system", "content": "You are a careful coding assistant." },
+    { "role": "user", "content": "Keep the migration small and use the existing helper." },
+    { "role": "assistant", "content": "I updated the helper.", "provider_field": { "keep": true } },
+    { "role": "user", "content": "Please run the focused tests." }
+  ],
+  "tools": [
+    { "type": "function", "function": { "name": "read_file", "description": "Read a project file", "parameters": { "type": "object", "properties": { "path": { "type": "string" } }, "required": ["path"], "additionalProperties": false } } }
+  ],
+  "tool_choice": "auto",
+  "temperature": 0.2,
+  "top_p": 0.9,
+  "frequency_penalty": 0,
+  "reasoning_effort": "high",
+  "prompt_cache_key": "synthetic-cache-key",
+  "prompt_cache_retention": "short",
+  "service_tier": "auto",
+  "provider_extra": { "ordered": [1, 2, 3], "unicode": "café" },
+  "max_completion_tokens": 2048,
+  "n": 1,
+  "stream": true,
+  "stream_options": { "include_usage": true },
+  "store": true
+}

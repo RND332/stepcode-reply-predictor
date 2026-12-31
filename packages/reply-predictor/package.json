@@ -1,0 +1,17 @@
+{
+  "name": "@rnd332/stepcode-reply-predictor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "keywords": ["pi-package"],
+  "pi": { "extensions": ["./src/index.ts"] },
+  "peerDependencies": {
+    "@step-harness/coding-agent": "0.84.4",
+    "@step-harness/pi-tui": "0.84.4"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.ts",
+    "smoke": "node --test test/package.test.ts"
+  },
+  "engines": { "node": ">=22.19.0" }
+}

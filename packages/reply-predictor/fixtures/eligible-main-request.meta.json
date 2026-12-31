@@ -1,0 +1,8 @@
+{
+  "sourceCommit": "ed1d6c0a8b6323ec6b0053acafe8b02e1b7e7239",
+  "packageVersion": "0.84.4",
+  "mainSha256": "0b8a2c12c9b52390152ad91afa37b6e734128dad2be925f81c724f82d6d3a94a",
+  "finalCacheRead": 7,
+  "settledText": "The focused tests pass.",
+  "note": "Synthetic eligible Step-shaped fixture, validated against the real pinned Step loader. Expected prediction body generated independently from the product instruction and main JSON, not from package code."
+}
